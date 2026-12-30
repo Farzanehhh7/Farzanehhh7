@@ -62,6 +62,7 @@ I care about honest implementation status, tested code, and systems that handle 
 | Project | What it is | Built with |
 | --- | --- | --- |
 | 📊 **[codal](https://github.com/Farzanehhh7/codal)** | Collects Iranian Codal announcements, parses financial-statement files, and supports valuation workflows (TTM, EPS, P/E, P/B) | Python · Django · Celery |
+| 🕸️ **fraud-detection-gnn** *(private repository)* | Financial fraud detection with graph neural networks | Python · PyTorch Geometric · XGBoost |
 | 💊 **[pharmacy](https://github.com/Farzanehhh7/pharmacy)** | Darustan — demo health e-commerce platform with regulatory sellability rules, SSR/SEO, cart and checkout | TypeScript · React · Prisma |
 | 🦷 **[dental-store](https://github.com/Farzanehhh7/dental-store)** | Persian/RTL B2B/B2C dental & medical supplies store with server-side pricing and secure OTP sessions | React · TypeScript · Express |
 | 🗂️ **[vocab-app](https://github.com/Farzanehhh7/vocab-app)** | Leitner-box vocabulary learning app | Next.js · TypeScript · PostgreSQL |
